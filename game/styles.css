@@ -1,0 +1,33 @@
+/* Skyward Courier page shell: the game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 18%, #274b73 0%, #101d33 55%, #070d1a 100%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: #eaf4ff;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px;
+}
+#sky {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(160, 205, 255, 0.25);
+  background: #87b7dd;
+  cursor: crosshair;
+  touch-action: none;
+}
+#hint {
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: rgba(220, 238, 255, 0.75);
+}
